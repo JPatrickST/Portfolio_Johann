@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+/* Colors and fonts, used as classes: bg-panel, text-muted, border-line, font-display ... */
+@theme {
+  --color-bg: #0f172a;
+  --color-panel: #0b1325;
+  --color-surface: #121b30;
+  --color-line: #1f2a44;
+  --color-fg: #e2e8f0;
+  --color-muted: #94a3b8;
+  --color-dim: #64748b;
+  --color-accent: #818cf8;
+  --color-ok: #22c55e;
+  --font-display: "Newsreader", Georgia, serif;
+  --font-body: Inter, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+  color-scheme: dark;
+}
+body {
+  background: var(--color-bg);
+  color: var(--color-fg);
+  font-family: var(--font-body);
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
